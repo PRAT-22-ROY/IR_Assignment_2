@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+networkx
+matplotlib
+beautifulsoup4
+requests
+lxml
+kagglehub
